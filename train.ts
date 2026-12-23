@@ -1,19 +1,26 @@
 /* 
 
-TASK L
+TASK M
 
-So'zlarni ketma-ketligini buzmasdan har bir so'zni alohida teskarisiga o'girib beradigan function tuzing.
+Array ichidagi har bir raqam uchun raqamning o'zi va uning 
+kvadratidan tashkil topgan object hosil qilib qaytarsin.
 
-Masalan: reverseSentence("we like coding!") return "ew ekil !gnidoc"
-
+Masalan: getSquareNumbers([1, 2, 3]) 
+return [{number: 1, square: 1}, ...]
 
 
 
 */
-console.log('F_task')
-function reverseSentence(str:string) {
-    return str.split("").reverse().join("");
+console.log("M_task");
+
+function getSquareNumbers(nums: number[]) {
+  return nums.map((n) => ({
+    number: n,
+    square: n * n,
+  }));
 }
- 
-console.log(reverseSentence("hohlagan soz") )
+
+// call:
+console.log(getSquareNumbers([1, 2, 3]));
+
 
