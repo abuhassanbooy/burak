@@ -1,6 +1,7 @@
 // biz controllerlarni doim objectlar orqali hosil qilamiz . 
 import  {Request,Response} from "express";
 import {T} from "../libs/types/common"
+import MemberService from "../models/member.service";
 
 const restaurantController :T={} ; // {}bu yerga turli xil methodlarni berishimiz mumkin
 
