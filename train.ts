@@ -1,22 +1,24 @@
 /* 
-TASK N
+TASK O
 
-Stringni palindrom ekanligini aniqlab true yoki false qaytarsin.
+Array ichidagi har xil qiymatlardan faqat sonlar yig'indisini hisoblab qaytarsin.
 
-Masalan: palindromCheck("dad") return true
+Masalan: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45
 
 
 */
 console.log("Task-N")
 
-function palindromCheck(str:string): boolean {
-   return str === str.split('').reverse().join('');
- 
+function calculateSumOfNumbers(arr: unknown[]): number {
+  let kas = 0;
 
+  for (const item of arr) {
+    if (typeof item === "number") {
+      kas += item;
+    }
+  }
+
+  return kas;
 }
 
-
-console.log(palindromCheck("dad")); // true
-// console.log(palindromCheck("hello"));   // false
-
-
+console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]))
