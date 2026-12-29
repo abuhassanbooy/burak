@@ -11,3 +11,14 @@ LESSON[55] :  STANDARSDS OF THE PROJECT
 --- ERROR HANDLING : 
 
 */
+
+console.log("========================")
+/*
+LESSON[56]. MEMBER SERVICE MODEL . (ADMIN SIGHUP ) : 
+
+REJA: 
+* Adminka loyihasing login 
+API ni develop qilamiz .
+* Passwordlarni hashing qilish mexanizmi , ya'ni bcryptni organamiz. 
+
+ */
