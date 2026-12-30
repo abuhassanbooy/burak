@@ -1,24 +1,23 @@
 /* 
-TASK O
 
-Array ichidagi har xil qiymatlardan faqat sonlar yig'indisini hisoblab qaytarsin.
 
-Masalan: calculateSumOfNumbers([10, "10", {son: 10}, true, 35]) return 45
+TASK P
 
+Objectni nested array sifatida convert qilib qaytarsin.
+
+Masalan: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]]
 
 */
-console.log("Task-N")
+console.log("Task-P")
 
-function calculateSumOfNumbers(arr: unknown[]): number {
-  let kas = 0;
+function objectToArray(obj: Record<string, unknown>): [string, unknown][] {
+  const result: [string, unknown][] = [];
 
-  for (const item of arr) {
-    if (typeof item === "number") {
-      kas += item;
-    }
+  for (const key of Object.keys(obj)) {
+    result.push([key, obj[key]]);
   }
 
-  return kas;
+  return result;
 }
 
-console.log(calculateSumOfNumbers([10, "10", { son: 10 }, true, 35]))
+console.log(objectToArray({ a: 10, b: 20 }))
