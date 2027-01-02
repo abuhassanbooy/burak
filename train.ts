@@ -1,23 +1,21 @@
 /* 
 
 
-TASK P
+TASK Q
 
-Objectni nested array sifatida convert qilib qaytarsin.
-
-Masalan: objectToArray({a: 10, b: 20}) return [["a", 10], ["b", 20]]
-
+Objectda berilgan string propertysi borligini tekshirsin.
+Masalan: hasProperty({name: "BMW"}, "name") → true
 */
 console.log("Task-P")
 
-function objectToArray(obj: Record<string, unknown>): [string, unknown][] {
-  const result: [string, unknown][] = [];
-
+function hasProperty(obj: object, prop: string): boolean {
   for (const key of Object.keys(obj)) {
-    result.push([key, obj[key]]);
+    if (key === prop) {
+      return true;
+    }
   }
 
-  return result;
+  return false;
 }
 
-console.log(objectToArray({ a: 10, b: 20 }))
+console.log(hasProperty({ name: "BMW" }, "name"));  // true
