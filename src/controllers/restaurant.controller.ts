@@ -13,7 +13,7 @@ const restaurantController :T={} ; // {}bu yerga turli xil methodlarni berishimi
 restaurantController.goHome=(req:Request,res:Response)=>{
     try{
         console.log("GO Home ishga tushdi")
-        res.send("Home Page")
+        res.render("home");
         //types of response : send | json | redirect | end | render
 
     } catch(err){
@@ -24,7 +24,7 @@ restaurantController.goHome=(req:Request,res:Response)=>{
 restaurantController.getSignup=(req:Request,res:Response)=>{
     try{
          console.log("Get SignUP  ishga tushdi")
-          res.send("SignUp Page")
+         res.render("signup");
     } catch(err){
         console.log("Error getSignup",err)
     }
@@ -33,7 +33,7 @@ restaurantController.getSignup=(req:Request,res:Response)=>{
 restaurantController.getLogin=(req:Request,res:Response)=>{
     try{
         console.log("Get Login ishga tushdi")
-          res.send("Login Page")
+          res.render("login");
     } catch(err){
         console.log("Error getLogin",err)
     }
