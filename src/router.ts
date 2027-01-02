@@ -3,12 +3,8 @@ const router = express.Router() ;
 import memberController from "./controllers/member.controller";
 
 
+router.post("/login",memberController.login);
+// ^ browser post requestlarni amalga oshirolmaydi, u faqat get uchun xizmat qiladi. 
 
-// router.get("/",memberController.goHome
-// );
-
-// router.get("/login",memberController.getLogin);
-
-// router.get("/signup",memberController.getSignup);
-
+router.post("/signup",memberController.signup)
 export default router ;
